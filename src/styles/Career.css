@@ -1,0 +1,250 @@
+/* HERO */
+.aboutt {
+ position: relative;
+  width: 100%;
+  min-height: 450px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 80px auto;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(244, 242, 242, 0.008);
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.about-hero-title {
+  font-size: 56px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.about-hero-subtitle {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* CONTAINER */
+.career-container {
+  max-width: 900px;
+  margin: 100px auto;
+  padding: 0 20px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* TITLE */
+.career-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  color: #111827;
+}
+
+.career-title span {
+  color: #6366f1;
+}
+
+/* CATEGORY */
+.career-category {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 40px 0 20px;
+}
+
+/* JOB CARD */
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  padding: 30px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* TEXT */
+.job-left h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+.job-left {
+  max-width: 70%;   
+}
+.apply-btn {
+  margin-left: auto;   
+  padding: 10px 22px;
+  border-radius: 999px;
+ 
+  cursor: pointer;
+  white-space: nowrap;
+}
+.job-meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 5px 0;
+}
+
+.job-meta span {
+  color: #6366f1;
+}
+
+.job-desc {
+  font-size: 14px;
+  color: #9ca3af;
+  max-width: 500px;
+}
+
+/* BUTTON */
+.apply-btn {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+ 
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;     /* 🔥 IMPORTANT */
+  flex-shrink: 0;          /* 🔥 prevent hide */
+}
+.apply-btn:hover {
+  background: #111827;
+ 
+}
+
+/* HOVER EFFECT */
+.job-card:hover {
+  transform: translateY(-2px);
+  transition: 0.2s;
+}
+
+.cta-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta-section h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cta-section p {
+  color: #9ca3af;
+  margin-bottom: 25px;
+}
+
+.cta-btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #5B5EF4, #8B5CF6);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  opacity: 0.9;
+}
+
+
+/* 🔥 FULL SECTION BACKGROUND */
+.testimonial-container {
+  background: #f5f5f7;   /* ash color */
+  padding: 60px 20px;    /* reduced space */
+  text-align: center;
+}
+
+/* TITLE */
+.testimonial-container h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* CARD */
+.testimonial-card {
+  position: relative;
+  max-width: 650px;   
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px 20px;  
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* CONTENT */
+.testimonial-content img {
+  width: 70px;       /* 🔽 smaller image */
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.testimonial-content h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.role {
+  font-size: 13px;
+  color: #777;
+}
+
+.stars {
+  color: #fbbf24;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.desc {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* NAV BUTTONS */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  width: 36px;      
+  height: 36px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.nav-btn.left {
+  left: -18px;
+}
+
+.nav-btn.right {
+  right: -18px;
+}
+
+.nav-btn:hover {
+  background: #5B5EF4;
+  color: #fff;
+}

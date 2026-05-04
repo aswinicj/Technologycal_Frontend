@@ -1,0 +1,258 @@
+.contact-hero {
+  position: relative;
+  padding: 100px 20px 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  overflow: visible;
+}
+
+/* GRADIENT OVERLAY */
+.contact-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(168, 85, 247, 0.85),
+    rgba(59, 130, 246, 0.85)
+  );
+  z-index: 0;
+}
+
+/* TOP TEXT */
+.contact-top {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+}
+
+.contact-top h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-top p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* FLOATING CARD */
+.contact-card {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -120px;
+  width: 90%;
+  max-width: 900px;
+  z-index: 5;
+}
+
+/* FORM BOX */
+.contact-form {
+  background: #f9fafb;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+/* ROW */
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-row input {
+  flex: 1;
+}
+
+/* INPUTS */
+input,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+button {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .contact-card {
+    bottom: -150px;
+  }
+}
+
+/* SECTION */
+.global-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.global-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.global-sub {
+  color: #6b7280;
+  margin: 10px auto 40px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* GRID */
+.global-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.global-card {
+  background: #f9fafb;
+  padding: 40px 20px;
+  border-radius: 20px;
+  width: 280px;
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+}
+
+.global-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* MAIN BADGE */
+.badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: linear-gradient(90deg,#6366f1,#8b5cf6);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* CIRCLE IMAGE */
+.circle {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* COLORS */
+.pink { background: #fce7f3; }
+.blue { background: #dbeafe; }
+.green { background: #dcfce7; }
+
+/* TEXT */
+.global-card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.global-card p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.faq-section {
+  padding: 80px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.faq-title {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.faq-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* ITEM */
+.faq-item {
+  background: #fff;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  padding: 18px 20px;
+  cursor: pointer;
+  border: 1px solid #e5e7eb;
+  transition: 0.3s;
+}
+
+.faq-item.active {
+  background: #f3f4f6;
+}
+
+/* QUESTION */
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+/* RIGHT CIRCLE */
+.circle-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #e5e7eb;
+}
+
+.faq-item.active .circle-btn {
+  background: #4f46e5;
+}
+
+/* ANSWER */
+.faq-answer {
+  margin-top: 16px;
+  text-align: left;
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.7;
+}
